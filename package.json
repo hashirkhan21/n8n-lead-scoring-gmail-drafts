@@ -1,0 +1,12 @@
+{
+  "name": "n8n-lead-scoring-gmail-drafts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "n8n workflow: website form lead, AI field extraction, rule-based Hot/Warm/Cold score, Google Sheet row and a Gmail draft (never sent)",
+  "scripts": {
+    "build": "node scripts/build-workflow.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT"
+}

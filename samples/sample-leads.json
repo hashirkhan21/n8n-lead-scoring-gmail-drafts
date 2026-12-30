@@ -1,0 +1,27 @@
+[
+  {
+    "label": "Clinic website, big budget, soon",
+    "expect": { "status": "Hot", "draft": true },
+    "body": { "Name": "Priya Nair", "Email": "priya@harbourphysio.example", "Company": "Harbour Physio", "Message": "We need a new website with online booking for our 3 clinics. Budget around $12k, hoping to launch within the next month." }
+  },
+  {
+    "label": "Plumber wants SEO, mid budget, no rush",
+    "expect": { "status": "Warm", "draft": true },
+    "body": { "name": "Tom Becker", "email": "tom@beckerplumbing.example", "company": "Becker Plumbing", "message": "Looking for SEO help, our site doesn't show up on Google. Maybe $4,000 to start. No rush, sometime in the next 3 months." }
+  },
+  {
+    "label": "Logo for a side project, small budget",
+    "expect": { "status": "Cold", "draft": true },
+    "body": { "name": "Jess Lim", "email": "jess.lim@mail.example", "message": "Can you make me a logo for my side project? I have about $300." }
+  },
+  {
+    "label": "Cafe asks about automation, no budget given",
+    "expect": { "status": "Needs review", "draft": true },
+    "body": { "name": "Mark O'Connor", "email": "mark@coastlinecafe.example", "company": "Coastline Cafe", "message": "Hi, I'd like to chat about automating our online orders and stock. What would it cost?" }
+  },
+  {
+    "label": "Accounting firm, USD budget range, ASAP",
+    "expect": { "status": "Hot", "draft": true },
+    "body": { "full name": "Ana Silva", "Email Address": "ana@silvaco.example", "Company": "Silva & Co Accounting", "Project details": "We want to automate client onboarding emails and connect our forms to our CRM. Budget is 5-8k USD, ASAP please." }
+  }
+]
